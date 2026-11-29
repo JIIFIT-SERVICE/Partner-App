@@ -1166,7 +1166,7 @@ public class Register extends AppCompatActivity {
                                     finish();
                                 }
                             } else {
-                                Intent intent = new Intent(Register.this, ApplicationSubmittedActivity.class);
+                                Intent intent = new Intent(Register.this, PostRegistrationInstructionsActivity.class);
                                 intent.putExtra("EXTRA_EXPERT_ID", expertId);
                                 startActivity(intent);
                                 finish();
@@ -4361,7 +4361,7 @@ public class Register extends AppCompatActivity {
                 .setMessage(message)
                 .setPositiveButton("Log In", (dialog, which) -> {
                     dialog.dismiss();
-                    Intent intent = new Intent(Register.this, LoginActivity.class);
+                    Intent intent = new Intent(Register.this, PostRegistrationInstructionsActivity.class);
                     intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP);
                     startActivity(intent);
                     finish();
@@ -4787,7 +4787,7 @@ public class Register extends AppCompatActivity {
                                 .putString("userType", "expert")
                                 .apply();
 
-                        Intent intent = new Intent(Register.this, LoginActivity.class);
+                        Intent intent = new Intent(Register.this,PostRegistrationInstructionsActivity.class);
                         intent.putExtra("EXTRA_EXPERT_ID", registeredExpertId);
                         intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
                         startActivity(intent);
