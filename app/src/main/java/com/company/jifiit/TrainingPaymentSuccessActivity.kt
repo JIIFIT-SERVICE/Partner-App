@@ -156,6 +156,7 @@ class TrainingPaymentSuccessActivity : AppCompatActivity() {
     }
 
     override fun onBackPressed() {
+        super.onBackPressed()
         redirectToLogin()
     }
 
