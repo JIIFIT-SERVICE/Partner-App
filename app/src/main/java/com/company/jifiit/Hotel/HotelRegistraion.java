@@ -40,6 +40,7 @@ import com.android.volley.toolbox.Volley;
 import com.company.jifiit.Constant;
 import com.company.jifiit.Hotel.Adapter.HotelRegistrationAdapter;
 import com.company.jifiit.LoginActivity;
+import com.company.jifiit.PostRegistrationInstructionsActivity;
 import com.company.jifiit.R;
 import com.google.android.material.slider.RangeSlider;
 import com.google.android.material.textfield.TextInputEditText;
@@ -1239,7 +1240,7 @@ public class HotelRegistraion extends AppCompatActivity {
                                 Toast.LENGTH_LONG).show();
 
                         if (status) {
-                            Intent intent = new Intent(HotelRegistraion.this, LoginActivity.class);
+                            Intent intent = new Intent(HotelRegistraion.this, PostRegistrationInstructionsActivity.class);
                             intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK
                                     | Intent.FLAG_ACTIVITY_CLEAR_TASK);
                             startActivity(intent);
